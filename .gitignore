@@ -18,5 +18,6 @@ UtsEmil*
 !.env.example
 *.env
 
-# file terlalu besar utk GitHub - ada di F:\Proyek Env\_FILE_BESAR\
-Laporan_Sistem_Reservasi_Tiket_Bioskop_Terdistribusi_v2.docx
+# dokumen laporan disimpan di GitHub Releases repo masing-masing, bukan di sini
+*.pdf
+*.docx
